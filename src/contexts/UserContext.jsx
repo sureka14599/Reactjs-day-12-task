@@ -1,0 +1,8 @@
+import { createContext } from "react";
+
+const UserContext = createContext({
+  name: "Guest",
+  isAdmin: false,
+});
+
+export default UserContext;
